@@ -88,7 +88,11 @@ export function Segmented<T extends string>({
   label: string;
 }) {
   return (
-    <div role="radiogroup" aria-label={label} className={cn('inline-flex gap-1 rounded-lg bg-surface-2 p-1', className)}>
+    <div
+      role="radiogroup"
+      aria-label={label}
+      className={cn('inline-flex gap-1 rounded-lg bg-surface-2 p-1', className)}
+    >
       {options.map((o) => (
         <button
           key={o.value}
@@ -120,7 +124,11 @@ export function Checkbox({ className, checked, ...props }: React.ComponentProps<
       {...props}
     >
       <CheckboxP.Indicator className="text-primary-fg">
-        {checked === 'indeterminate' ? <Minus className="size-3.5" strokeWidth={3} /> : <Check className="size-3.5" strokeWidth={3} />}
+        {checked === 'indeterminate' ? (
+          <Minus className="size-3.5" strokeWidth={3} />
+        ) : (
+          <Check className="size-3.5" strokeWidth={3} />
+        )}
       </CheckboxP.Indicator>
     </CheckboxP.Root>
   );
@@ -129,7 +137,10 @@ export function Checkbox({ className, checked, ...props }: React.ComponentProps<
 /* ── Slider ── */
 export function Slider({ className, ...props }: React.ComponentProps<typeof SliderP.Root>) {
   return (
-    <SliderP.Root className={cn('relative flex h-5 w-full touch-none select-none items-center', className)} {...props}>
+    <SliderP.Root
+      className={cn('relative flex h-5 w-full touch-none select-none items-center', className)}
+      {...props}
+    >
       <SliderP.Track className="relative h-1.5 grow overflow-hidden rounded-full bg-surface-3">
         <SliderP.Range className="absolute h-full bg-primary" />
       </SliderP.Track>

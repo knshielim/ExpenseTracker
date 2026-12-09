@@ -1,19 +1,20 @@
 import * as React from 'react';
 import { cn } from '@/lib/cn';
 
-export const Card = React.forwardRef<HTMLDivElement, React.HTMLAttributes<HTMLDivElement> & { interactive?: boolean }>(
-  ({ className, interactive, ...props }, ref) => (
-    <div
-      ref={ref}
-      className={cn(
-        'rounded-xl border border-border bg-surface shadow-card',
-        interactive && 'transition-all duration-base ease-out hover:-translate-y-0.5 hover:shadow-lift',
-        className,
-      )}
-      {...props}
-    />
-  ),
-);
+export const Card = React.forwardRef<
+  HTMLDivElement,
+  React.HTMLAttributes<HTMLDivElement> & { interactive?: boolean }
+>(({ className, interactive, ...props }, ref) => (
+  <div
+    ref={ref}
+    className={cn(
+      'rounded-xl border border-border bg-surface shadow-card',
+      interactive && 'transition-all duration-base ease-out hover:-translate-y-0.5 hover:shadow-lift',
+      className,
+    )}
+    {...props}
+  />
+));
 Card.displayName = 'Card';
 
 export function CardHeader({
