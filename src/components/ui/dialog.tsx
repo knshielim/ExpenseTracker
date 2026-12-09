@@ -47,11 +47,16 @@ export function DialogContent({
             {description ? (
               <D.Description className="mt-0.5 text-sm text-fg-muted">{description}</D.Description>
             ) : (
-              <D.Description className="sr-only">{typeof title === 'string' ? title : 'Dialog'}</D.Description>
+              <D.Description className="sr-only">
+                {typeof title === 'string' ? title : 'Dialog'}
+              </D.Description>
             )}
           </div>
           {!hideClose && (
-            <D.Close className="-mr-1 rounded-md p-1.5 text-fg-subtle hover:bg-surface-2 hover:text-fg" aria-label="Close">
+            <D.Close
+              className="-mr-1 rounded-md p-1.5 text-fg-subtle hover:bg-surface-2 hover:text-fg"
+              aria-label="Close"
+            >
               <X className="size-4" />
             </D.Close>
           )}

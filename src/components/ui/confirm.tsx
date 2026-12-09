@@ -42,7 +42,10 @@ export function ConfirmHost() {
               <Button variant="secondary">{options?.cancelLabel ?? 'Cancel'}</Button>
             </AD.Cancel>
             <AD.Action asChild>
-              <Button variant={options?.tone === 'primary' ? 'primary' : 'danger'} onClick={() => close(true)}>
+              <Button
+                variant={options?.tone === 'primary' ? 'primary' : 'danger'}
+                onClick={() => close(true)}
+              >
                 {options?.confirmLabel ?? 'Confirm'}
               </Button>
             </AD.Action>

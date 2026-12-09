@@ -5,7 +5,8 @@ import { cn } from '@/lib/cn';
 const variants = {
   primary:
     'bg-primary text-primary-fg shadow-xs hover:brightness-110 active:brightness-95 disabled:opacity-50',
-  secondary: 'bg-surface text-fg border border-border shadow-xs hover:bg-surface-2 hover:border-border-strong',
+  secondary:
+    'bg-surface text-fg border border-border shadow-xs hover:bg-surface-2 hover:border-border-strong',
   soft: 'bg-primary-soft text-primary-text hover:bg-primary/15',
   ghost: 'text-fg-muted hover:bg-surface-2 hover:text-fg',
   danger: 'bg-danger text-white shadow-xs hover:brightness-110',

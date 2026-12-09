@@ -9,11 +9,12 @@ export const Input = React.forwardRef<HTMLInputElement, React.InputHTMLAttribute
 );
 Input.displayName = 'Input';
 
-export const Textarea = React.forwardRef<HTMLTextAreaElement, React.TextareaHTMLAttributes<HTMLTextAreaElement>>(
-  ({ className, ...props }, ref) => (
-    <textarea ref={ref} className={cn(inputClass, 'h-auto min-h-[80px] py-2', className)} {...props} />
-  ),
-);
+export const Textarea = React.forwardRef<
+  HTMLTextAreaElement,
+  React.TextareaHTMLAttributes<HTMLTextAreaElement>
+>(({ className, ...props }, ref) => (
+  <textarea ref={ref} className={cn(inputClass, 'h-auto min-h-[80px] py-2', className)} {...props} />
+));
 Textarea.displayName = 'Textarea';
 
 /** Styled native select — native pickers are the most accessible option on mobile. */
