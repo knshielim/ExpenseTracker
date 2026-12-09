@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="alternate icon" href="favicon.ico" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#047857" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0a0f0e" media="(prefers-color-scheme: dark)" />
+    <title>Saku — calm, private personal finance</title>
+    <meta name="description" content="Saku is a private, local-first personal finance tracker. Log spending, set budgets, grow savings goals and get friendly insights — everything stays on your device." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Saku — money, calmly kept" />
+    <meta property="og:description" content="Budgets, goals and gentle offline insights. No bank logins, no tracking — your data never leaves your device." />
+    <meta property="og:image" content="og-image.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      // Apply theme before paint to avoid a flash
+      try {
+        var t = localStorage.getItem('saku-theme') || 'system';
+        var a = localStorage.getItem('saku-accent') || 'emerald';
+        var dark = t === 'dark' || (t === 'system' && matchMedia('(prefers-color-scheme: dark)').matches);
+        if (dark) document.documentElement.classList.add('dark');
+        if (a !== 'emerald') document.documentElement.dataset.accent = a;
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <noscript>Saku needs JavaScript to run — it keeps all your data on this device.</noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

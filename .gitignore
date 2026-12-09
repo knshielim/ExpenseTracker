@@ -13,3 +13,4 @@ test-results
 .vite
 stats.html
 *.tsbuildinfo
+dev-dist
