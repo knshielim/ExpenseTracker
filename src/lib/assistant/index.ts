@@ -282,13 +282,11 @@ export function answer(raw: string, ctx: InsightContext): AssistantAnswer {
         text: `Your biggest expense category ${period.label} is **${ctx.catName(b[0].categoryId)}** at ${ctx.fmt(b[0].amount)} (${formatPercent(b[0].share, 0)} of spending).`,
         chart: {
           kind: 'pie',
-          data: b
-            .slice(0, 6)
-            .map((x) => ({
-              label: ctx.catName(x.categoryId),
-              value: x.amount,
-              color: catColor(x.categoryId),
-            })),
+          data: b.slice(0, 6).map((x) => ({
+            label: ctx.catName(x.categoryId),
+            value: x.amount,
+            color: catColor(x.categoryId),
+          })),
         },
         followUps: [
           `How much did I spend on ${ctx.catName(b[0].categoryId).toLowerCase()} last month?`,
